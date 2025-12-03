@@ -1,0 +1,154 @@
+:root {
+  --bg-color: #050505;
+  --text-color: #e0e0e0;
+  --primary-color: #00ff41; /* Matrix Green */
+  --secondary-color: #00f3ff; /* Cyber Cyan */
+  --alert-color: #ff003c; /* Cyberpunk Red */
+  --font-mono: "Courier New", Courier, monospace;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Utilities */
+.text-primary {
+  color: var(--primary-color);
+}
+.text-secondary {
+  color: var(--secondary-color);
+}
+.text-alert {
+  color: var(--alert-color);
+}
+
+.glitch-text {
+  position: relative;
+  display: inline-block;
+}
+
+.glitch-text::before,
+.glitch-text::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--bg-color);
+}
+
+.glitch-text::before {
+  left: 2px;
+  text-shadow: -1px 0 var(--alert-color);
+  clip: rect(44px, 450px, 56px, 0);
+  animation: glitch-anim 5s infinite linear alternate-reverse;
+}
+
+.glitch-text::after {
+  left: -2px;
+  text-shadow: -1px 0 var(--secondary-color);
+  clip: rect(44px, 450px, 56px, 0);
+  animation: glitch-anim2 5s infinite linear alternate-reverse;
+}
+
+@keyframes glitch-anim {
+  0% {
+    clip: rect(33px, 9999px, 11px, 0);
+  }
+  20% {
+    clip: rect(86px, 9999px, 9px, 0);
+  }
+  40% {
+    clip: rect(21px, 9999px, 68px, 0);
+  }
+  60% {
+    clip: rect(2px, 9999px, 20px, 0);
+  }
+  80% {
+    clip: rect(55px, 9999px, 88px, 0);
+  }
+  100% {
+    clip: rect(12px, 9999px, 6px, 0);
+  }
+}
+
+@keyframes glitch-anim2 {
+  0% {
+    clip: rect(2px, 9999px, 88px, 0);
+  }
+  20% {
+    clip: rect(55px, 9999px, 11px, 0);
+  }
+  40% {
+    clip: rect(12px, 9999px, 6px, 0);
+  }
+  60% {
+    clip: rect(33px, 9999px, 9px, 0);
+  }
+  80% {
+    clip: rect(86px, 9999px, 20px, 0);
+  }
+  100% {
+    clip: rect(21px, 9999px, 68px, 0);
+  }
+}
+
+.cyber-btn {
+  background: transparent;
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+  padding: 10px 20px;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.cyber-btn:hover {
+  background: var(--primary-color);
+  color: var(--bg-color);
+  box-shadow: 0 0 10px var(--primary-color);
+}
+
+.scanline {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0) 50%,
+    rgba(0, 0, 0, 0.2) 50%,
+    rgba(0, 0, 0, 0.2)
+  );
+  background-size: 100% 4px;
+  pointer-events: none;
+  z-index: 9999;
+}
