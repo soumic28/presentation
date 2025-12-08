@@ -90,7 +90,7 @@ const Threats: React.FC = () => {
     return (
         <section style={{
             minHeight: '100vh',
-            padding: '4rem 2rem',
+            padding: '4rem 1rem',
             display: 'flex',
             flexDirection: 'column',
             justifyContent: 'center',
@@ -102,7 +102,7 @@ const Threats: React.FC = () => {
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.8 }}
                 style={{
-                    fontSize: '3rem',
+                    fontSize: 'clamp(2rem, 5vw, 3rem)',
                     marginBottom: '3rem',
                     color: 'var(--alert-color)',
                     textShadow: '0 0 10px var(--alert-color)'
@@ -132,7 +132,8 @@ const Threats: React.FC = () => {
                             border: '1px solid var(--alert-color)',
                             padding: '2rem',
                             borderRadius: '8px',
-                            width: '300px',
+                            width: '100%',
+                            maxWidth: '350px',
                             textAlign: 'center',
                             cursor: 'pointer',
                             position: 'relative',

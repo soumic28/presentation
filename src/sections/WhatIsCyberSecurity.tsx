@@ -5,7 +5,7 @@ const WhatIsCyberSecurity: React.FC = () => {
     return (
         <section style={{
             minHeight: '100vh',
-            padding: '4rem 2rem',
+            padding: '4rem 1rem',
             display: 'flex',
             flexDirection: 'column',
             justifyContent: 'center',
@@ -25,7 +25,7 @@ const WhatIsCyberSecurity: React.FC = () => {
                 }}
             >
                 <h2 style={{
-                    fontSize: '3rem',
+                    fontSize: 'clamp(2rem, 5vw, 3rem)',
                     marginBottom: '2rem',
                     color: 'var(--primary-color)',
                     textShadow: '0 0 10px var(--primary-color)',
@@ -37,7 +37,7 @@ const WhatIsCyberSecurity: React.FC = () => {
 
                 <div style={{
                     display: 'grid',
-                    gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
+                    gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
                     gap: '2rem',
                     marginTop: '3rem'
                 }}>
