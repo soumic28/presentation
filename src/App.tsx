@@ -1,6 +1,7 @@
 import './App.css'
 import Layout from './components/Layout';
 import Hero from './sections/Hero';
+import WhatIsCyberSecurity from './sections/WhatIsCyberSecurity';
 import Threats from './sections/Threats';
 import Importance from './sections/Importance';
 import Solutions from './sections/Solutions';
@@ -10,8 +11,9 @@ function App() {
   return (
     <Layout>
       <Hero />
-      <Threats />
+      <WhatIsCyberSecurity />
       <Importance />
+      <Threats />
       <Solutions />
       <Conclusion />
     </Layout>

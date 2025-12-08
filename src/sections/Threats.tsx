@@ -63,6 +63,24 @@ const threatsData = [
                 <p>New "polymorphic" malware uses AI to rewrite its own code every time it infects a new system, changing its digital fingerprint to evade detection by traditional antivirus software.</p>
             </>
         )
+    },
+    {
+        title: 'IOT ATTACKS',
+        description: 'Your smart fridge, thermostat, and baby monitor are all potential entry points. As we connect more devices, we create more vulnerabilities.',
+        stat: '1.5 Billion Attacks/Year',
+        icon: '🌐',
+        details: (
+            <>
+                <h3 style={{ color: 'var(--secondary-color)', marginTop: 0 }}>The Weakest Link</h3>
+                <p>Internet of Things (IoT) devices often lack basic security features. They are shipped with default passwords (like "admin/admin") that users rarely change, making them easy targets for botnets.</p>
+
+                <h3 style={{ color: 'var(--secondary-color)' }}>Mirai Botnet</h3>
+                <p>The infamous Mirai botnet scanned the internet for insecure IoT devices and used them to launch massive DDoS attacks, taking down major websites like Twitter, Netflix, and Reddit.</p>
+
+                <h3 style={{ color: 'var(--secondary-color)' }}>Privacy Risks</h3>
+                <p>Compromised cameras and microphones can be used for spying. Smart locks can be unlocked remotely. The convenience of a connected home comes with significant privacy trade-offs.</p>
+            </>
+        )
     }
 ];
 

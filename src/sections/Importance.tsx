@@ -191,6 +191,9 @@ const Importance: React.FC = () => {
                 <h3 style={{ color: 'var(--secondary-color)' }}>Infrastructure Vulnerability</h3>
                 <p>Cyber attacks on critical infrastructure (power grids, water systems, hospitals) have increased by 30%. These aren't just data leaks; they are potential life-or-death situations. In 2024, ransomware attacks on healthcare organizations caused significant delays in patient care.</p>
 
+                <h3 style={{ color: 'var(--secondary-color)' }}>National Security</h3>
+                <p>Cyber warfare is the new battlefield. State-sponsored attacks target government agencies, defense contractors, and election systems. Protecting digital borders is now as crucial as protecting physical ones.</p>
+
                 <div style={{
                     marginTop: '2rem',
                     padding: '1.5rem',
